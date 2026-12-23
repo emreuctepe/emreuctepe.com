@@ -1,0 +1,67 @@
+/* Sozluk sayfalari arasindaki glitch gecisi (0.16 sn).
+   dictionary.py'de TRANSITION = "fast" iken kullanilir.
+   Hareketi azalt tercihi dictionary.css'te gecisi tumden kapatiyor. */
+
+::view-transition-group(*) {
+  animation-duration: 0.16s;
+  animation-timing-function: steps(3, end);
+}
+
+/* Eski sayfa aninda gider; solma yok */
+::view-transition-old(*) {
+  animation: none;
+  opacity: 0;
+}
+
+::view-transition-new(*) {
+  animation: glitch-word 0.16s step-end both;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  animation-name: glitch-page;
+}
+
+/* Sayfa seritler halinde, hafifce kaymis olarak yerine oturur */
+@keyframes glitch-page {
+  0% {
+    clip-path: polygon(0 12%, 100% 12%, 100% 31%, 0 31%, 0 58%, 100% 58%, 100% 74%, 0 74%);
+    transform: translateX(-10px);
+  }
+  35% {
+    clip-path: polygon(0 0, 100% 0, 100% 44%, 0 44%, 0 63%, 100% 63%, 100% 92%, 0 92%);
+    transform: translateX(6px);
+  }
+  70% {
+    clip-path: none;
+    transform: translateX(-2px);
+  }
+  100% {
+    clip-path: none;
+    transform: none;
+  }
+}
+
+/* Kelime, sitenin rastgele rengiyle bir an ciftlenir */
+@keyframes glitch-word {
+  0% {
+    clip-path: inset(0 -20px 45% -20px);
+    filter: drop-shadow(7px 0 var(--inline-link-color, #adb0b6));
+    transform: translateX(-6px);
+  }
+  35% {
+    clip-path: inset(30% -20px 0 -20px);
+    filter: drop-shadow(-5px 0 var(--inline-link-color, #adb0b6));
+    transform: translateX(5px);
+  }
+  70% {
+    clip-path: none;
+    filter: drop-shadow(2px 0 var(--inline-link-color, #adb0b6));
+    transform: none;
+  }
+  100% {
+    clip-path: none;
+    filter: none;
+    transform: none;
+  }
+}

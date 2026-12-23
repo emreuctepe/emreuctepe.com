@@ -5,6 +5,7 @@ window.STRINGS = {
   page_desc:        { tr: "Emre Üçtepe'nin kişisel sitesi — projeler, yazılar ve iletişim.", en: "Emre Üçtepe's personal site — projects, articles and contact.", ja: "ヱムレ・ウチュテペの個人サイト。プロジェクト、記事、連絡先。" },
 
   profile_alt:      { tr: "Emre Üçtepe profil fotoğrafı", en: "Profile photo of Emre Üçtepe", ja: "ヱムレ・ウチュテペのプロフィール写真" },
+  word_of_day:      { tr: "günün kelimesi", en: "word of the day", ja: "今日の言葉" },
   email_label:      { tr: "E-posta gönder", en: "Send an email", ja: "メールを送る" },
 
   name:             { tr: "Emre Üçtepe", en: "Emre Üçtepe", ja: "ヱムレ・ウチュテペ" },

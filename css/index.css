@@ -70,6 +70,7 @@ header {
 }
 
 #header-logo {
+  position: relative;
   text-align: center;
 }
 
@@ -83,6 +84,54 @@ header {
 
 #profile-glitch-canvas canvas {
   border-radius: 50%;
+}
+
+/* Gunun kelimesi: fotografin sag ustunde konusma baloncugu */
+#word-bubble {
+  position: absolute;
+  left: calc(50% + 40px);
+  bottom: calc(100% - 14px);
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(170px, 50vw - 52px);
+  padding: 6px 13px 8px;
+  border: 1px solid #4a4d52;
+  border-radius: 14px;
+  background: #101214;
+  color: white;
+  font-size: 19px;
+  line-height: 1.25;
+  text-align: left;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+#word-bubble[hidden] {
+  display: none;
+}
+
+#word-bubble::after {
+  content: "";
+  position: absolute;
+  left: 13px;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  background: inherit;
+  border: solid #4a4d52;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+
+#word-bubble small {
+  display: block;
+  color: #8E9094;
+  font-size: 12px;
+}
+
+#word-bubble:hover,
+#word-bubble:focus-visible {
+  color: var(--inline-link-color, white);
 }
 
 #header-content p {
@@ -312,6 +361,8 @@ a.more:hover .arrow {
   #page {
     position: initial;
     padding: 10vw;
+    /* Fotografin ustundeki baloncuk ekrandan tasmasin */
+    padding-top: calc(10vw + 36px);
     grid-row-gap: 5vh;
     grid-template-columns: 1fr;
     grid-auto-flow: row;

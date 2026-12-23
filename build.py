@@ -22,6 +22,8 @@ import re
 import subprocess
 import sys
 
+import dictionary
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SOURCE_LANG = "tr"
 SITE = "https://emreuctepe.com"
@@ -206,7 +208,7 @@ def last_modified(rel):
     return _git("log", "-1", "--format=%cs", "--", rel) or today
 
 
-def build_sitemap(langs):
+def build_sitemap(langs, extra=()):
     """Var olan her sayfayi hreflang kumesiyle birlikte sitemap.xml'e yazar.
 
     Her <url> blogu kumenin tamamini - kendisini de - tekrar eder; eksik ya da
@@ -220,21 +222,22 @@ def build_sitemap(langs):
     ]
     count = 0
 
+    groups = []
     for page in PAGES:
         present = [l for l in langs if os.path.exists(os.path.join(ROOT, page_path(l, page)))]
-        if SOURCE_LANG not in present:
-            continue
+        if SOURCE_LANG in present:
+            groups.append({l: (page_url(l, page), page_path(l, page)) for l in present})
 
-        for lang in present:
+    for group in groups + list(extra):
+        for url, rel in group.values():
             lines.append("")
             lines.append("  <url>")
-            lines.append("    <loc>%s</loc>" % page_url(lang, page))
-            lines.append("    <lastmod>%s</lastmod>" % last_modified(page_path(lang, page)))
-            for alt in present:
-                lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>'
-                             % (alt, page_url(alt, page)))
+            lines.append("    <loc>%s</loc>" % url)
+            lines.append("    <lastmod>%s</lastmod>" % last_modified(rel))
+            for alt, (alt_url, _) in group.items():
+                lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (alt, alt_url))
             lines.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>'
-                         % page_url(SOURCE_LANG, page))
+                         % group[SOURCE_LANG][0])
             lines.append("  </url>")
             count += 1
 
@@ -283,7 +286,7 @@ def main():
         print("\nHicbir sayfa uretilmedi. Bu beklenen durum: lang/strings.js'deki "
               "en/ja sutunlari hala bos.")
 
-    print("URETILDI sitemap.xml      - %d adres" % build_sitemap([SOURCE_LANG] + langs))
+    print("URETILDI sitemap.xml      - %d adres" % build_sitemap([SOURCE_LANG] + langs, dictionary.build()))
 
     if problems:
         sys.exit(1)
