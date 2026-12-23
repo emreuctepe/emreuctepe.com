@@ -225,7 +225,7 @@
     img.src = sources[0];
   }
 
-  loadFirstAvailable(["images/avatar-240.webp", "images/IMG_6924.jpeg"], (img) => {
+  loadFirstAvailable(["/images/avatar-240.webp", "/images/IMG_6924.jpeg"], (img) => {
     scratch.width = SIZE;
     scratch.height = SIZE;
     sctx.clearRect(0, 0, SIZE, SIZE);
