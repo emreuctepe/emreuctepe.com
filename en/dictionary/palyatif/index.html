@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>palyatif — dictionary</title>
+  <title>palliative (palyatif) — dictionary</title>
   <meta name="description" content="palliative">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="palyatif — dictionary">
+  <meta property="og:title" content="palliative (palyatif) — dictionary">
   <meta property="og:description" content="palliative">
   <meta property="og:url" content="https://emreuctepe.com/en/dictionary/palyatif/">
   <link rel="canonical" href="https://emreuctepe.com/en/dictionary/palyatif/">
@@ -22,18 +22,36 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="words">
+    <ul>
+      <li><a href="/en/dictionary/ilim/">knowledge</a></li>
+      <li><a href="/en/dictionary/gonul/">heart</a></li>
+      <li><a href="/en/dictionary/kawazu/">frog</a></li>
+      <li><a href="/en/dictionary/muteveffa/">deceased</a></li>
+      <li><a href="/en/dictionary/palyatif/" aria-current="page">palliative</a></li>
+      <li><a href="/en/dictionary/varta/">peril, predicament</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">5</p>
-    <h1 style="--len: 8; view-transition-name: w-palyatif">palyatif</h1>
-    <div class="meaning">
-      <p>palliative</p>
-    </div>
+    <h1 style="--len: 10; view-transition-name: w-palyatif">palliative</h1>
     <figure>
       <blockquote>Sorunlara palyatif yaklaşırsak seneye aynı şeyleri yeniden konuşuruz.</blockquote>
     </figure>
+    <p class="others"><span lang="tr">palyatif</span></p>
   </main>
   <nav>
-    <div class="links"><a href="/en/dictionary/">dictionary</a> <a href="/en/dictionary/muteveffa/" rel="prev">müteveffa</a> <a href="/en/dictionary/varta/" rel="next">varta</a></div>
+    <div class="links"><a href="/en/dictionary/">dictionary</a> <a href="/en/dictionary/muteveffa/" rel="prev">← deceased</a> <a href="/en/dictionary/varta/" rel="next">peril, predicament →</a></div>
     <div class="langs"><a href="/dictionary/palyatif/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/palyatif/" hreflang="en" lang="en" aria-current="true" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/palyatif/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

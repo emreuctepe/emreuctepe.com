@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>varta — dictionary</title>
+  <title>peril, predicament (varta) — dictionary</title>
   <meta name="description" content="peril, predicament">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="varta — dictionary">
+  <meta property="og:title" content="peril, predicament (varta) — dictionary">
   <meta property="og:description" content="peril, predicament">
   <meta property="og:url" content="https://emreuctepe.com/en/dictionary/varta/">
   <link rel="canonical" href="https://emreuctepe.com/en/dictionary/varta/">
@@ -22,19 +22,38 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="words">
+    <ul>
+      <li><a href="/en/dictionary/ilim/">knowledge</a></li>
+      <li><a href="/en/dictionary/gonul/">heart</a></li>
+      <li><a href="/en/dictionary/kawazu/">frog</a></li>
+      <li><a href="/en/dictionary/muteveffa/">deceased</a></li>
+      <li><a href="/en/dictionary/palyatif/">palliative</a></li>
+      <li><a href="/en/dictionary/varta/" aria-current="page">peril, predicament</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">6</p>
-    <h1 style="--len: 5; view-transition-name: w-varta">varta</h1>
-    <div class="meaning">
-      <p>peril, predicament</p>
-    </div>
+    <h1 style="--len: 18; view-transition-name: w-varta">peril, predicament</h1>
     <figure>
       <blockquote>burada, birbirimize hayat denen vartayı atlatmakta yardım edelim diye bulunuyoruz. (Kurt Vonnegut)</blockquote>
       <figcaption>Murat Menteş - Derde Deva Randevu</figcaption>
     </figure>
+    <p class="others"><span lang="tr">varta</span>, <span lang="ja"><ruby>危機<rp>(</rp><rt>きき</rt><rp>)</rp></ruby>、<ruby>窮地<rp>(</rp><rt>きゅうち</rt><rp>)</rp></ruby>、<ruby>難局<rp>(</rp><rt>なんきょく</rt><rp>)</rp></ruby></span></p>
+    <div class="tags"><a href="/en/dictionary/tag/murat-mentes/" rel="tag">Murat Menteş</a></div>
   </main>
   <nav>
-    <div class="links"><a href="/en/dictionary/">dictionary</a> <a href="/en/dictionary/palyatif/" rel="prev">palyatif</a></div>
+    <div class="links"><a href="/en/dictionary/">dictionary</a> <a href="/en/dictionary/palyatif/" rel="prev">← palliative</a></div>
     <div class="langs"><a href="/dictionary/varta/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/varta/" hreflang="en" lang="en" aria-current="true" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/varta/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

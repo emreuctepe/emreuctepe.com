@@ -111,6 +111,108 @@ a:focus-visible {
   margin-top: 14px;
 }
 
+/* Baslikta okunuslar kucuk kalsin, satiri genisletmesin */
+h1 rt {
+  font-size: 0.24em;
+}
+
+.word h1:has(ruby) {
+  margin-top: 0.3em;
+}
+
+.word h1:lang(ja) {
+  letter-spacing: 0;
+}
+
+/* Kelimenin diger dillerdeki karsiliklari */
+.others {
+  font-size: 18px;
+  margin-top: 72px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  font-size: 16px;
+}
+
+.word .tags {
+  margin-top: 40px;
+}
+
+.tags a[aria-current] {
+  color: white;
+}
+
+.word .tags a::before {
+  content: '# ';
+  color: #7d8085;
+}
+
+/* Kelime sayfasindaki liste: dar ekranda ustte yana kayan serit, genis ekranda solda */
+.words {
+  font-size: 16px;
+  margin: 0 -24px 9vh;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.words ul {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  padding: 0 24px;
+  width: max-content;
+}
+
+.words a {
+  display: block;
+  padding: 8px 0;
+}
+
+.words a:focus-visible {
+  outline-offset: -1px;
+}
+
+.words a[aria-current] {
+  color: var(--inline-link-color, white);
+}
+
+body.word {
+  padding-top: 20px;
+}
+
+@media (min-width: 1000px) {
+  body.word {
+    max-width: 62rem;
+    padding: 16vh 24px 40px 15rem;
+  }
+
+  .words {
+    position: fixed;
+    top: 16vh;
+    bottom: 40px;
+    left: max(24px, calc(50vw - 31rem + 24px));
+    width: 11rem;
+    margin: 0;
+    overflow: hidden auto;
+    scrollbar-width: thin;
+    scrollbar-color: #2a2d31 transparent;
+  }
+
+  .words ul {
+    display: block;
+    padding: 0;
+    width: auto;
+  }
+
+  .words a {
+    padding: 4px 0;
+    overflow-wrap: anywhere;
+  }
+}
+
 figure {
   margin-top: 64px;
 }
@@ -126,7 +228,8 @@ blockquote {
   line-height: 1.6;
 }
 
-blockquote:lang(ja) {
+/* :lang degil: Japonca sayfadaki Turkce alinti italik kalsin */
+blockquote[lang="ja"] {
   font-style: normal;
   letter-spacing: 0.06em;
 }
@@ -163,6 +266,14 @@ figcaption {
   margin: 4px 0 44px;
   max-width: 26em;
   text-wrap: balance;
+}
+
+.index .tags {
+  margin-bottom: 32px;
+}
+
+.index .tags .num {
+  font-size: 13px;
 }
 
 .index ul {
@@ -232,7 +343,7 @@ nav {
 }
 
 @media (max-width: 600px) {
-  body {
+  body.index {
     padding-top: 12vh;
   }
 

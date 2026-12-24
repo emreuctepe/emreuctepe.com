@@ -2,7 +2,11 @@
 
 okuyarak, düşünerek ve yaşayarak edinilen bilgi; insanın önce kendini tanımasıyla anlam kazanan bilme hâli.
 
+en: knowledge
+
 en: knowledge gained by reading, thinking and living; a knowing that finds its meaning only once you know yourself.
+
+ja: {知|ち}
 
 ja: 読み、考え、生きることで得られる知。まず自分自身を知ることで意味を持つもの。
 
@@ -16,7 +20,11 @@ ja: 読み、考え、生きることで得られる知。まず自分自身を�
 
 sevginin, isteğin ve inceliğin kaynağı sayılan iç dünya; kalbin elle tutulamayan yanı.
 
+en: heart
+
 en: the inner world held to be the source of love, longing and tenderness; the side of the heart no hand can touch.
+
+ja: {心|こころ}
 
 ja: 愛や願い、優しさの源とされる内なる世界。手では触れられない、心のもう一つの面。
 
@@ -30,7 +38,11 @@ ja: 愛や願い、優しさの源とされる内なる世界。手では触れ�
 
 japonca “kurbağa” (蛙). gündelik dilde *kaeru* denir; *kawazu* eski ve şiire ait biçimidir.
 
+en: frog
+
 en: japanese for “frog” (蛙). the everyday word is *kaeru*; *kawazu* is its old, poetic form.
+
+ja: {蛙|かわず}
 
 ja: 「蛙」の古い呼び方で、詩歌に用いられる。日常では「かえる」と言う。
 

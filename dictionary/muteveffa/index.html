@@ -22,6 +22,26 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="kelimeler">
+    <ul>
+      <li><a href="/dictionary/ilim/">ilim</a></li>
+      <li><a href="/dictionary/gonul/">gönül</a></li>
+      <li><a href="/dictionary/kawazu/">kawazu</a></li>
+      <li><a href="/dictionary/muteveffa/" aria-current="page">müteveffa</a></li>
+      <li><a href="/dictionary/palyatif/">palyatif</a></li>
+      <li><a href="/dictionary/varta/">varta</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">4</p>
     <h1 style="--len: 9; view-transition-name: w-muteveffa">müteveffa</h1>
@@ -32,9 +52,11 @@
       <blockquote>müteveffa yazarlarla söyleşi</blockquote>
       <figcaption>Murat Menteş - Derde Deva Randevu</figcaption>
     </figure>
+    <p class="others"><span lang="en">deceased</span>, <span lang="ja"><ruby>故人<rp>(</rp><rt>こじん</rt><rp>)</rp></ruby></span></p>
+    <div class="tags"><a href="/dictionary/tag/murat-mentes/" rel="tag">Murat Menteş</a></div>
   </main>
   <nav>
-    <div class="links"><a href="/dictionary/">sözlük</a> <a href="/dictionary/kawazu/" rel="prev">kawazu</a> <a href="/dictionary/palyatif/" rel="next">palyatif</a></div>
+    <div class="links"><a href="/dictionary/">sözlük</a> <a href="/dictionary/kawazu/" rel="prev">← kawazu</a> <a href="/dictionary/palyatif/" rel="next">palyatif →</a></div>
     <div class="langs"><a href="/dictionary/muteveffa/" hreflang="tr" lang="tr" aria-current="true" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/muteveffa/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/muteveffa/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

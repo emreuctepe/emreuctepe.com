@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>müteveffa — 辞書</title>
+  <title>故人 (müteveffa) — 辞書</title>
   <meta name="description" content="故人">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="müteveffa — 辞書">
+  <meta property="og:title" content="故人 (müteveffa) — 辞書">
   <meta property="og:description" content="故人">
   <meta property="og:url" content="https://emreuctepe.com/ja/dictionary/muteveffa/">
   <link rel="canonical" href="https://emreuctepe.com/ja/dictionary/muteveffa/">
@@ -22,19 +22,38 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="言葉">
+    <ul>
+      <li><a href="/ja/dictionary/ilim/">知</a></li>
+      <li><a href="/ja/dictionary/gonul/">心</a></li>
+      <li><a href="/ja/dictionary/kawazu/">蛙</a></li>
+      <li><a href="/ja/dictionary/muteveffa/" aria-current="page">故人</a></li>
+      <li><a href="/ja/dictionary/palyatif/" lang="tr">palyatif</a></li>
+      <li><a href="/ja/dictionary/varta/">危機、窮地、難局</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">4</p>
-    <h1 style="--len: 9; view-transition-name: w-muteveffa">müteveffa</h1>
-    <div class="meaning">
-      <p><ruby>故人<rp>(</rp><rt>こじん</rt><rp>)</rp></ruby></p>
-    </div>
+    <h1 style="--len: 4; view-transition-name: w-muteveffa"><ruby>故人<rp>(</rp><rt>こじん</rt><rp>)</rp></ruby></h1>
     <figure>
       <blockquote>müteveffa yazarlarla söyleşi</blockquote>
       <figcaption>Murat Menteş - Derde Deva Randevu</figcaption>
     </figure>
+    <p class="others"><span lang="tr">müteveffa</span>, <span lang="en">deceased</span></p>
+    <div class="tags"><a href="/ja/dictionary/tag/murat-mentes/" rel="tag">Murat Menteş</a></div>
   </main>
   <nav>
-    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/kawazu/" rel="prev">kawazu</a> <a href="/ja/dictionary/palyatif/" rel="next">palyatif</a></div>
+    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/kawazu/" rel="prev">← 蛙</a> <a href="/ja/dictionary/palyatif/" rel="next" lang="tr">palyatif →</a></div>
     <div class="langs"><a href="/dictionary/muteveffa/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/muteveffa/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/muteveffa/" hreflang="ja" lang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

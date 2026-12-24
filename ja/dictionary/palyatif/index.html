@@ -22,18 +22,39 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="言葉">
+    <ul>
+      <li><a href="/ja/dictionary/ilim/">知</a></li>
+      <li><a href="/ja/dictionary/gonul/">心</a></li>
+      <li><a href="/ja/dictionary/kawazu/">蛙</a></li>
+      <li><a href="/ja/dictionary/muteveffa/">故人</a></li>
+      <li><a href="/ja/dictionary/palyatif/" lang="tr" aria-current="page">palyatif</a></li>
+      <li><a href="/ja/dictionary/varta/">危機、窮地、難局</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">5</p>
-    <h1 style="--len: 8; view-transition-name: w-palyatif">palyatif</h1>
+    <h1 lang="tr" style="--len: 8; view-transition-name: w-palyatif">palyatif</h1>
     <div class="meaning" lang="tr">
       <p>bir şeyin üstünü örtmek. semptomları gidermek, temelde tedavisi mümkün olmayan hastalığın acısını gidermeye yönelik tedavi.</p>
     </div>
     <figure>
       <blockquote>Sorunlara palyatif yaklaşırsak seneye aynı şeyleri yeniden konuşuruz.</blockquote>
     </figure>
+    <p class="others"><span lang="en">palliative</span></p>
   </main>
   <nav>
-    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/muteveffa/" rel="prev">müteveffa</a> <a href="/ja/dictionary/varta/" rel="next">varta</a></div>
+    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/muteveffa/" rel="prev">← 故人</a> <a href="/ja/dictionary/varta/" rel="next">危機、窮地、難局 →</a></div>
     <div class="langs"><a href="/dictionary/palyatif/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/palyatif/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/palyatif/" hreflang="ja" lang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

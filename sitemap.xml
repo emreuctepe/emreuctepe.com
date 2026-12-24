@@ -85,7 +85,7 @@
 
   <url>
     <loc>https://emreuctepe.com/dictionary/ilim/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/ilim/"/>
@@ -94,7 +94,7 @@
 
   <url>
     <loc>https://emreuctepe.com/en/dictionary/ilim/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/ilim/"/>
@@ -103,7 +103,7 @@
 
   <url>
     <loc>https://emreuctepe.com/ja/dictionary/ilim/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/ilim/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/ilim/"/>
@@ -112,7 +112,7 @@
 
   <url>
     <loc>https://emreuctepe.com/dictionary/gonul/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/gonul/"/>
@@ -121,7 +121,7 @@
 
   <url>
     <loc>https://emreuctepe.com/en/dictionary/gonul/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/gonul/"/>
@@ -130,7 +130,7 @@
 
   <url>
     <loc>https://emreuctepe.com/ja/dictionary/gonul/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/gonul/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/gonul/"/>
@@ -243,6 +243,87 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/varta/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/varta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/varta/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/dictionary/tag/yunus-emre/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/en/dictionary/tag/yunus-emre/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/ja/dictionary/tag/yunus-emre/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/yunus-emre/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/yunus-emre/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/dictionary/tag/matsuo-basho/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/en/dictionary/tag/matsuo-basho/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/ja/dictionary/tag/matsuo-basho/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/matsuo-basho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/matsuo-basho/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/dictionary/tag/murat-mentes/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/en/dictionary/tag/murat-mentes/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
+  </url>
+
+  <url>
+    <loc>https://emreuctepe.com/ja/dictionary/tag/murat-mentes/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emreuctepe.com/en/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://emreuctepe.com/ja/dictionary/tag/murat-mentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emreuctepe.com/dictionary/tag/murat-mentes/"/>
   </url>
 
 </urlset>

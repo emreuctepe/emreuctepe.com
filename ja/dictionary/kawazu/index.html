@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>kawazu — 辞書</title>
+  <title>蛙 (kawazu) — 辞書</title>
   <meta name="description" content="「蛙」の古い呼び方で、詩歌に用いられる。日常では「かえる」と言う。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="kawazu — 辞書">
+  <meta property="og:title" content="蛙 (kawazu) — 辞書">
   <meta property="og:description" content="「蛙」の古い呼び方で、詩歌に用いられる。日常では「かえる」と言う。">
   <meta property="og:url" content="https://emreuctepe.com/ja/dictionary/kawazu/">
   <link rel="canonical" href="https://emreuctepe.com/ja/dictionary/kawazu/">
@@ -22,9 +22,29 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="言葉">
+    <ul>
+      <li><a href="/ja/dictionary/ilim/">知</a></li>
+      <li><a href="/ja/dictionary/gonul/">心</a></li>
+      <li><a href="/ja/dictionary/kawazu/" aria-current="page">蛙</a></li>
+      <li><a href="/ja/dictionary/muteveffa/">故人</a></li>
+      <li><a href="/ja/dictionary/palyatif/" lang="tr">palyatif</a></li>
+      <li><a href="/ja/dictionary/varta/">危機、窮地、難局</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">3</p>
-    <h1 style="--len: 6; view-transition-name: w-kawazu">kawazu</h1>
+    <h1 style="--len: 2; view-transition-name: w-kawazu"><ruby>蛙<rp>(</rp><rt>かわず</rt><rp>)</rp></ruby></h1>
     <div class="meaning">
       <p>「蛙」の古い呼び方で、詩歌に用いられる。日常では「かえる」と言う。</p>
     </div>
@@ -32,9 +52,11 @@
       <blockquote lang="ja"><ruby>古池<rp>(</rp><rt>ふるいけ</rt><rp>)</rp></ruby>や<ruby>蛙<rp>(</rp><rt>かわず</rt><rp>)</rp></ruby><ruby>飛<rp>(</rp><rt>と</rt><rp>)</rp></ruby>びこむ<ruby>水<rp>(</rp><rt>みず</rt><rp>)</rp></ruby>の<ruby>音<rp>(</rp><rt>おと</rt><rp>)</rp></ruby></blockquote>
       <figcaption>Matsuo Bashō</figcaption>
     </figure>
+    <p class="others"><span lang="tr">kawazu</span>, <span lang="en">frog</span></p>
+    <div class="tags"><a href="/ja/dictionary/tag/matsuo-basho/" rel="tag">Matsuo Bashō</a></div>
   </main>
   <nav>
-    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/gonul/" rel="prev">gönül</a> <a href="/ja/dictionary/muteveffa/" rel="next">müteveffa</a></div>
+    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/gonul/" rel="prev">← 心</a> <a href="/ja/dictionary/muteveffa/" rel="next">故人 →</a></div>
     <div class="langs"><a href="/dictionary/kawazu/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/kawazu/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/kawazu/" hreflang="ja" lang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

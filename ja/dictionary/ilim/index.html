@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ilim — 辞書</title>
+  <title>知 (ilim) — 辞書</title>
   <meta name="description" content="読み、考え、生きることで得られる知。まず自分自身を知ることで意味を持つもの。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ilim — 辞書">
+  <meta property="og:title" content="知 (ilim) — 辞書">
   <meta property="og:description" content="読み、考え、生きることで得られる知。まず自分自身を知ることで意味を持つもの。">
   <meta property="og:url" content="https://emreuctepe.com/ja/dictionary/ilim/">
   <link rel="canonical" href="https://emreuctepe.com/ja/dictionary/ilim/">
@@ -22,9 +22,29 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="言葉">
+    <ul>
+      <li><a href="/ja/dictionary/ilim/" aria-current="page">知</a></li>
+      <li><a href="/ja/dictionary/gonul/">心</a></li>
+      <li><a href="/ja/dictionary/kawazu/">蛙</a></li>
+      <li><a href="/ja/dictionary/muteveffa/">故人</a></li>
+      <li><a href="/ja/dictionary/palyatif/" lang="tr">palyatif</a></li>
+      <li><a href="/ja/dictionary/varta/">危機、窮地、難局</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">1</p>
-    <h1 style="--len: 4; view-transition-name: w-ilim">ilim</h1>
+    <h1 style="--len: 2; view-transition-name: w-ilim"><ruby>知<rp>(</rp><rt>ち</rt><rp>)</rp></ruby></h1>
     <div class="meaning">
       <p>読み、考え、生きることで得られる知。まず自分自身を知ることで意味を持つもの。</p>
     </div>
@@ -32,9 +52,11 @@
       <blockquote>İlim ilim bilmektir<br>İlim kendin bilmektir<br>Sen kendini bilmezsin<br>Ya nice okumaktır</blockquote>
       <figcaption>Yunus Emre</figcaption>
     </figure>
+    <p class="others"><span lang="tr">ilim</span>, <span lang="en">knowledge</span></p>
+    <div class="tags"><a href="/ja/dictionary/tag/yunus-emre/" rel="tag">Yunus Emre</a></div>
   </main>
   <nav>
-    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/gonul/" rel="next">gönül</a></div>
+    <div class="links"><a href="/ja/dictionary/">辞書</a> <a href="/ja/dictionary/gonul/" rel="next">心 →</a></div>
     <div class="langs"><a href="/dictionary/ilim/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/ilim/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/ilim/" hreflang="ja" lang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"

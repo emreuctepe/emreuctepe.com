@@ -22,6 +22,26 @@
   <script src="/js/random-link-color.js"></script>
 </head>
 <body class="word">
+  <aside class="words" aria-label="kelimeler">
+    <ul>
+      <li><a href="/dictionary/ilim/">ilim</a></li>
+      <li><a href="/dictionary/gonul/">gönül</a></li>
+      <li><a href="/dictionary/kawazu/">kawazu</a></li>
+      <li><a href="/dictionary/muteveffa/">müteveffa</a></li>
+      <li><a href="/dictionary/palyatif/" aria-current="page">palyatif</a></li>
+      <li><a href="/dictionary/varta/">varta</a></li>
+    </ul>
+  </aside>
+  <script>
+    function centerWord() {
+      let box = document.querySelector('.words');
+      let a = box.querySelector('[aria-current]').getBoundingClientRect(), b = box.getBoundingClientRect();
+      box.scrollTop += a.top - b.top - (b.height - a.height) / 2;
+      box.scrollLeft += a.left - b.left - (b.width - a.width) / 2;
+    }
+    centerWord();
+    document.fonts.ready.then(centerWord); // font gelince genislikler degisir
+  </script>
   <main>
     <p class="num">5</p>
     <h1 style="--len: 8; view-transition-name: w-palyatif">palyatif</h1>
@@ -31,9 +51,10 @@
     <figure>
       <blockquote>Sorunlara palyatif yaklaşırsak seneye aynı şeyleri yeniden konuşuruz.</blockquote>
     </figure>
+    <p class="others"><span lang="en">palliative</span></p>
   </main>
   <nav>
-    <div class="links"><a href="/dictionary/">sözlük</a> <a href="/dictionary/muteveffa/" rel="prev">müteveffa</a> <a href="/dictionary/varta/" rel="next">varta</a></div>
+    <div class="links"><a href="/dictionary/">sözlük</a> <a href="/dictionary/muteveffa/" rel="prev">← müteveffa</a> <a href="/dictionary/varta/" rel="next">varta →</a></div>
     <div class="langs"><a href="/dictionary/palyatif/" hreflang="tr" lang="tr" aria-current="true" onclick="try{localStorage.setItem('lang','tr')}catch(_){}">TR</a> · <a href="/en/dictionary/palyatif/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(_){}">EN</a> · <a href="/ja/dictionary/palyatif/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(_){}">日本語</a></div>
   </nav>
   <script data-goatcounter="https://emreuctepe.goatcounter.com/count"
