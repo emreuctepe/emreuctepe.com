@@ -36,3 +36,33 @@ ja: 「蛙」の古い呼び方で、詩歌に用いられる。日常では「�
 
 > {古池|ふるいけ}や{蛙|かわず}{飛|と}びこむ{水|みず}の{音|おと}
 — Matsuo Bashō
+
+# müteveffa
+
+vefat etmiş kişi.
+
+en: deceased
+
+ja: {故人|こじん}
+
+> müteveffa yazarlarla söyleşi
+— Murat Menteş - Derde Deva Randevu
+
+# palyatif
+
+bir şeyin üstünü örtmek. semptomları gidermek, temelde tedavisi mümkün olmayan hastalığın acısını gidermeye yönelik tedavi.
+
+en: palliative
+
+> Sorunlara palyatif yaklaşırsak seneye aynı şeyleri yeniden konuşuruz.
+
+# varta
+
+atlatılması gereken bir şey. şaka bir yana, zor durum, büyük tehlike.
+
+en: peril, predicament
+
+ja: {危機|きき}、{窮地|きゅうち}、{難局|なんきょく}
+
+> burada, birbirimize hayat denen vartayı atlatmakta yardım edelim diye bulunuyoruz. (Kurt Vonnegut)
+— Murat Menteş - Derde Deva Randevu
