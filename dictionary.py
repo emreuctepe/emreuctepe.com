@@ -136,6 +136,11 @@ def tag_slug(tag):
     return unicodedata.normalize("NFC", plain)
 
 
+def author(source):
+    """Murat Menteş - Derde Deva Randevu -> Murat Menteş"""
+    return re.split(r"\s+[-–—]\s+", source)[0]
+
+
 def add_tag(entry, tag):
     tag = without_furigana(tag).replace("*", "").strip()
     if tag_slug(tag):
@@ -156,7 +161,7 @@ def parse(text):
                 said = [l[1:].strip() for l in lines if l.startswith(">")]
                 source = " ".join(l.lstrip("—- ") for l in lines if not l.startswith(">"))
                 entry["quotes"].append((said, source))
-                add_tag(entry, re.split(r"\s+[-–—]\s+", source)[0])
+                add_tag(entry, author(source))
             elif lines[0].startswith("etiket:"):
                 for tag in " ".join(lines)[len("etiket:"):].split(","):
                     add_tag(entry, tag)
