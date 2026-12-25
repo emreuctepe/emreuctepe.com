@@ -413,6 +413,21 @@ let prefersReducedMotion = window.matchMedia &&
   let linkEls = document.querySelectorAll('a');
   let isHoverAnimating = false;
 
+  // Ayni data-hover-group'taki baglantilar birlikte canlanir (gunun kelimesi
+  // baloncugu ile projelerdeki sozluk). Acilis kopyalari listeye girmez.
+  let groupedEls = [];
+  originalContentEls.forEach(function(root) {
+    groupedEls.push(...root.querySelectorAll('a[data-hover-group]'));
+  });
+
+  function hoverTargets(el) {
+    let group = el.getAttribute('data-hover-group');
+    if (!group) return [el];
+    return groupedEls.filter(function(other) {
+      return other.getAttribute('data-hover-group') === group && other.offsetParent !== null;
+    });
+  }
+
   function handleMouseOver(e) {
     let el = e.target;
     while (el && el.tagName.toLowerCase() !== 'a') {
@@ -421,12 +436,12 @@ let prefersReducedMotion = window.matchMedia &&
     if (!el) {
       return;
     }
-    let r = animateLink(el);
+    let running = hoverTargets(el).map(animateLink);
     isHoverAnimating = true;
 
     let handleMouseOut = function(e) {
       el.removeEventListener('mouseout', handleMouseOut);
-      r.stop();
+      running.forEach(function(r) { r.stop(); });
       isHoverAnimating = false;
     }
 
@@ -590,7 +605,7 @@ let prefersReducedMotion = window.matchMedia &&
     if (!work) return;
     let moreBtn = work.querySelector('a.more');
     let heading = work.querySelector('h2');
-    let extras = Array.prototype.slice.call(work.querySelectorAll('ul > li')).slice(3);
+    let extras = Array.prototype.slice.call(work.querySelectorAll('ul > li')).slice(2);
     let opened = false;
 
     const OFFSET = 28;

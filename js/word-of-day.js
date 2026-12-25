@@ -46,15 +46,30 @@
     }
   }
 
+  // Kok sayfa JS ile cevrilebiliyor; sozluk baglantilari da o dile gitsin
+  let lang = document.documentElement.lang;
+  let link = document.querySelector('#content #dictionary-link');
+  if (link && lang !== 'tr') link.href = '/' + lang + '/dictionary/';
+
   fetch('/dictionary/words.json').then(function(r) {
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }).then(function(words) {
     if (!words.length) return;
-    let word = words[pick(words.length, new Date())];
-    let lang = document.documentElement.lang;
-    bubble.querySelector('span').textContent = word[1];
-    bubble.href = (lang === 'tr' ? '' : '/' + lang) + '/dictionary/' + encodeURIComponent(word[0]) + '/';
+    let root = (lang === 'tr' ? '' : '/' + lang) + '/dictionary/';
+    let shown;
+
+    function update() {
+      let word = words[pick(words.length, new Date())];
+      if (word === shown) return;
+      shown = word;
+      bubble.querySelector('span').textContent = word[1];
+      bubble.href = root + encodeURIComponent(word[0]) + '/';
+    }
+    update();
+    // Acik kalan sekme gece yarisindan sonra eski kelimede takilmasin
+    setInterval(update, 60000);
+    document.addEventListener('visibilitychange', update);
 
     // Acilis animasyonu bitene kadar bekle; mv.js bu sirada basligi gizli tutar
     let header = document.querySelector('#header-content');

@@ -241,7 +241,7 @@ section p a {
   color: var(--inline-link-color, #8E9094);
 }
 
-#work ul li:nth-child(n+4) {
+#work ul li:nth-child(n+3) {
   display: none;
 }
 
